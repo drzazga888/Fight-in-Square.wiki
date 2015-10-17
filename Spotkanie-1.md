@@ -1,3 +1,7 @@
+# Technologie, z jakich będziemy korzystać:
+- SFML - bilioteka gaficzna(coś jak Winbgim), obsługuje multimedia; posłuży nam do rysowania;
+- Qt - biblioteka interfejsowa, posłuży do robienia interfejsu
+
 # Zdjęcia
 
 ![img_1](http://kdrzazga.pl/fight-in-square/meeting-1/20151016_223624.jpg)
