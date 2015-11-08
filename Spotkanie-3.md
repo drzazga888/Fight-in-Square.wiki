@@ -1,0 +1,1 @@
+* Trzeba dowiedzieć się o kompilacji statycznej w Qt (1 plik exe)
