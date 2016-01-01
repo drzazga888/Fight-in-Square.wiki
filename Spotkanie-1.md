@@ -1,5 +1,5 @@
 # Technologie, z jakich będziemy korzystać:
-- SFML - bilioteka gaficzna(coś jak Winbgim), obsługuje multimedia; posłuży nam do rysowania;
+- (nieaktualne) SFML - bilioteka gaficzna(coś jak Winbgim), obsługuje multimedia; posłuży nam do rysowania;
 - Qt - biblioteka interfejsowa, posłuży do robienia interfejsu
 
 # Zdjęcia
