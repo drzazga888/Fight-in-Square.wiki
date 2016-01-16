@@ -1,6 +1,9 @@
+- Gra rozpoczyna się gdy ilość graczy wyniesie 2; gdy w trakcie gry ta ilość zmaleje, gra ma nadal trwać
 - Serwer może obsłużyć maksymalnie 8 graczy
 - Nazwa gracza musi być unikatowa
 - Próba łączenia klienta z serwerem nie trwa dłużej niż 10 sekund
 - Nazwa gracza nie może być pusta
 - Nazwa gracza nie może być dłuższa niż 16 znaków
 - Nazwa gracza musi zawierać jedynie cyfry, małe i duże litery oraz znaki "_" i "."
+- Minimalny czas gry - 30 sekund
+- Maksymalny czas gry - 10 minut
