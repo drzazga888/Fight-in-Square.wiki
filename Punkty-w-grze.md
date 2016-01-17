@@ -9,4 +9,4 @@
 - Ktoś z drużyny zastrzeli wrogi czołg +1 pkt
 - Wygrana drużyny - każdy z drżyny dostaje +20 pkt (drużyna wygrywa, gdy suma punktów jednej z drużyn jest większa od drugiej drużyny, liczone na końcu gry) 
 
-**Na podstawie tego, która drużyna wygrywa, końcowy napis jest "Drużyna xxx wygrała"***
+**Na podstawie tego, która drużyna wygrywa, końcowy napis jest "Drużyna xxx wygrała"**
